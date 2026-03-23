@@ -5,3 +5,37 @@ html {
 body {
   font-family: Tahoma, san-serif;
 }
+.little{
+  width: 100px;
+}
+.big{
+  width: 500px;
+}
+.p1{
+  color:rgb(25, 224, 224);
+}
+.p2{
+  color:rgb(18, 143, 143);
+}
+.p3{
+  color:rgb(7, 59, 59);
+}
+
+h1 {
+  font-family: 'MyCustomFont', cursive; /* 'MyCustomFont' must match the name in step 2 */
+  color: #62a6e6;
+}
+
+.important{
+  border-style: solid;
+  border-weight: 4px;
+  border-color: aqua;
+}
+
+.highlight{
+  background-color: blue;
+}
+@font-face {
+  font-family: 'MyCustomFont';
+  src: url('UnifrakturMaguntia/UnifrakturMaguntia-Regular.ttf');
+}
